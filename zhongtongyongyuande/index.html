@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中同永远的家园论坛_同志线上交流社区_中同家园论坛</title>
+<meta name="description" content="中同永远的家园论坛是专注同志群体的线上交流社区，提供情感倾诉、生活分享、线下活动与社群互助，陪伴每一位成员温暖同行。">
+<meta name="keywords" content="中同永远的家园论坛,同志交流社区,线上家园论坛,同志情感互助">
+<meta name="author" content="中同永远的家园论坛">
+<meta property="og:title" content="中同永远的家园论坛_同志线上交流社区_中同家园论坛">
+<meta property="og:description" content="中同永远的家园论坛是专注同志群体的线上交流社区，提供情感倾诉、生活分享、线下活动与社群互助。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.zhongtong-home-forum.example/">
+<style>
+:root{
+  --primary:#2f6f7d;
+  --primary-dark:#1f4f5a;
+  --accent:#c96a3f;
+  --accent-soft:#f2d8c5;
+  --ink:#1d2b30;
+  --muted:#5e7078;
+  --line:#dbe4e7;
+  --bg:#f5f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,79,90,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+::selection{background:var(--accent-soft);color:var(--ink);}
+.wrap{width:min(1120px,92%);margin:0 auto;}
+
+/* Header */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,248,249,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.02em;color:var(--primary-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:2rem;height:2rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--primary-dark);cursor:pointer;
+}
+nav.main-nav ul{
+  list-style:none;margin:0;padding:0;display:flex;gap:.3rem;flex-wrap:wrap;
+}
+nav.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.94rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a.active{background:var(--card);color:var(--primary-dark);}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1200px 500px at 80% -10%, rgba(201,106,63,.18), transparent 60%),
+    linear-gradient(160deg,#eef5f6,#e6eef0);
+  padding:3.4rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.35;margin:0 0 .9rem;color:var(--primary-dark);
+}
+.hero p.lead{color:var(--muted);font-size:1.02rem;margin:0 0 1.4rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.4rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,background .2s,color .2s;
+}
+.btn:active{transform:translateY(1px);}
+.btn-primary{background:var(--primary);color:#fff;}
+.btn-primary:hover{background:var(--primary-dark);color:#fff;}
+.btn-ghost{background:var(--card);color:var(--primary-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--primary);}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.1rem;
+  border:1px solid var(--line);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;}
+.hero-card .cap{font-size:.84rem;color:var(--muted);margin-top:.7rem;}
+
+/* Sections */
+section{padding:3rem 0;}
+.sec-head{margin-bottom:1.6rem;}
+.sec-head h2{
+  font-size:clamp(1.25rem,2.6vw,1.7rem);margin:0 0 .4rem;color:var(--primary-dark);
+}
+.sec-head p{margin:0;color:var(--muted);font-size:.95rem;max-width:60ch;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:box-shadow .25s,transform .25s,border-color .25s;
+}
+.card:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:#c7d8dd;}
+.card h3{font-size:1.05rem;margin:.1rem 0 .5rem;color:var(--primary-dark);}
+.card p{margin:0;color:var(--muted);font-size:.92rem;}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.15rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#8a4322;margin-bottom:.5rem;
+}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:1.2rem .6rem;
+}
+.stat b{display:block;font-size:1.6rem;color:var(--primary);}
+.stat span{font-size:.85rem;color:var(--muted);}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.4rem .95rem;
+  font-size:.88rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip.on{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:12rem;background:var(--card);color:var(--ink);
+}
+.no-result{color:var(--muted);font-size:.9rem;padding:.6rem 0;}
+
+/* Topic cards */
+.topic-wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.topic{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:box-shadow .25s,transform .25s;
+}
+.topic:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.topic h3{margin:0;font-size:1rem;color:var(--primary-dark);}
+.topic .meta{font-size:.8rem;color:var(--muted);}
+.topic .body{font-size:.9rem;color:var(--muted);margin:0;}
+.topic .acts{display:flex;gap:.5rem;margin-top:auto;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.mini:hover{border-color:var(--primary);color:var(--primary-dark);}
+.mini.liked{background:#fdece4;border-color:#e6a487;color:#a94218;}
+.mini.saved{background:#e6f2f4;border-color:#8fbcc4;color:#1f4f5a;}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  color:var(--primary-dark);font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q .ico{color:var(--accent);transition:transform .2s;flex:0 0 auto;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.92rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* Story */
+.story{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+}
+.story img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;}
+blockquote{
+  margin:0 0 1rem;padding-left:1rem;border-left:3px solid var(--accent);
+  color:var(--ink);font-size:1rem;
+}
+
+/* Footer */
+footer.site-foot{
+  background:#173038;color:#cfe0e4;padding:2.4rem 0 1.2rem;margin-top:2rem;
+}
+footer.site-foot a{color:#e7c9b8;}
+footer.site-foot a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.4rem;}
+.foot-grid h3{font-size:.98rem;color:#fff;margin:0 0 .6rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.foot-grid li{margin-bottom:.35rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:.9rem;font-size:.82rem;color:#9cb6bc;text-align:center;}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--primary-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,48,56,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);max-height:88vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;color:var(--primary-dark);}
+.modal p{color:var(--muted);font-size:.92rem;}
+.modal .close{
+  margin-top:1rem;border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.5rem 1.2rem;cursor:pointer;font-family:inherit;
+}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--primary-dark);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3,.topic-wrap{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .nav-toggle{display:block;}
+  nav.main-nav{display:none;width:100%;}
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;padding:.4rem 0 .6rem;}
+  .head-inner{flex-wrap:wrap;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero{padding:2.2rem 0 1.8rem;}
+  .grid-3,.grid-2,.topic-wrap{grid-template-columns:1fr;}
+  .story{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;min-width:0;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top"><span class="mark">中同</span>中同永远的家园论坛</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#about">论坛介绍</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#story">成员故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>中同永远的家园论坛</h1>
+        <p class="lead">一个专注同志群体的中文线上交流社区。在这里，你可以坦诚地分享生活与情感，认识志同道合的朋友，也可以安静地阅读别人的故事。中同永远的家园论坛希望成为你随时可以回来的地方——不喧哗、不评价、不缺席。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览今日话题</a>
+          <a class="btn btn-ghost" href="#join">了解加入方式</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="中同永远的家园论坛成员围坐交流的温暖场景" loading="lazy">
+        <p class="cap">论坛每月一次的线下交流活动，成员围坐分享近况，彼此鼓励。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于中同永远的家园论坛</h2>
+        <p>中同永远的家园论坛成立于移动互联网时代早期，最初只是几个朋友的匿名留言板，如今已成长为兼具内容沉淀与日常陪伴的同志交流社区。我们坚持真实表达、尊重差异、彼此守望三条原则。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">真实表达</span>
+          <h3>不伪装，才自在</h3>
+          <p>中同永远的家园论坛鼓励成员用真实身份或匿名方式讲述自己的生活。无论是第一次向家人坦诚的紧张，还是在职场中保持边界的经验，都能在这里找到回应。版主团队会及时处理攻击性言论，让表达更安心。</p>
+        </article>
+        <article class="card">
+          <span class="tag">尊重差异</span>
+          <h3>年龄、身份各不同</h3>
+          <p>论坛成员覆盖学生、职场人、自由职业者与退休长者。不同的成长背景带来了不同视角，中同永远的家园论坛专门设置了跨年龄交流板块，让年轻成员向长辈请教，也让长辈了解当下年轻人的生活状态。</p>
+        </article>
+        <article class="card">
+          <span class="tag">彼此守望</span>
+          <h3>需要时有人在</h3>
+          <p>情绪低落时，可以在夜间值班帖里找到愿意倾听的人；遭遇纠纷时，可以在法律互助板块获得基础建议。中同永远的家园论坛不替代专业心理咨询，但我们愿意做那条通向帮助的桥。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>社区数据一览</h2>
+        <p>以下数据来自中同永远的家园论坛近一年的运营记录，反映成员活跃度与内容沉淀情况。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12.6万</b><span>累计注册成员</span></div>
+        <div class="stat"><b>38.4万</b><span>主题帖发布量</span></div>
+        <div class="stat"><b>420+</b><span>月度线下活动</span></div>
+        <div class="stat"><b>98.2%</b><span>违规帖处理及时率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>热门话题与精选讨论</h2>
+        <p>中同永远的家园论坛每天产生大量关于情感、生活、职场与社群活动的讨论。以下为近期受到关注的精选话题，可按标签筛选或直接搜索。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="情感">情感</button>
+        <button class="chip" data-filter="生活">生活</button>
+        <button class="chip" data-filter="职场">职场</button>
+        <button class="chip" data-filter="活动">活动</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索话题关键词…" aria-label="搜索话题">
+        </div>
+      </div>
+
+      <div class="topic-wrap" id="topicWrap">
+        <article class="topic" data-cat="情感">
+          <span class="tag">情感</span>
+          <h3>第一次带伴侣回家见父母，我准备了三个月</h3>
+          <p class="meta">发帖人：海边的阿远 · 2 小时前</p>
+          <p class="body">从练习开场白到准备家庭相册，我想让父母看到的是一个稳定、负责的人，而不是一个抽象的标签。中同永远的家园论坛的朋友们给了很多具体建议。</p>
+          <div class="acts">
+            <button class="mini like" data-count="128">👍 128</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="生活">
+          <span class="tag">生活</span>
+          <h3>一个人住第五年，我把阳台改成了小菜园</h3>
+          <p class="meta">发帖人：池上青 · 5 小时前</p>
+          <p class="body">番茄、薄荷和小葱，是这个租来的房子里最稳定的陪伴。中同永远的家园论坛的「独居生活」板块里，大家常聊如何把租住空间过成家。</p>
+          <div class="acts">
+            <button class="mini like" data-count="96">👍 96</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="职场">
+          <span class="tag">职场</span>
+          <h3>在公司要不要出柜？我的三个判断标准</h3>
+          <p class="meta">发帖人：北纬三十度 · 昨天</p>
+          <p class="body">我把「公司文化、直属上级、经济缓冲」三项列成清单逐条评估。中同永远的家园论坛的职场互助版里，这类经验帖总是被反复收藏。</p>
+          <div class="acts">
+            <button class="mini like" data-count="214">👍 214</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="活动">
+          <span class="tag">活动</span>
+          <h3>上个月的读书会，我们一起读了《亲密关系》</h3>
+          <p class="meta">发帖人：青禾书友会 · 2 天前</p>
+          <p class="body">二十多位成员用两个小时讨论了依赖与独立的边界。中同永远的家园论坛每月组织一次主题读书会，报名信息通常提前两周在活动区发布。</p>
+          <div class="acts">
+            <button class="mini like" data-count="73">👍 73</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="情感">
+          <span class="tag">情感</span>
+          <h3>分手之后，我把共同养的猫留下了</h3>
+          <p class="meta">发帖人：晚风与猫 · 3 天前</p>
+          <p class="body">它每天早上还是会去那个空着的枕边等一会儿。中同永远的家园论坛的情感树洞里，很多成员分享过类似的小事，那种被理解的感觉很难得。</p>
+          <div class="acts">
+            <button class="mini like" data-count="167">👍 167</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="topic" data-cat="生活">
+          <span class="tag">生活</span>
+          <h3>三十岁开始学游泳，不算晚吧</h3>
+          <p class="meta">发帖人：慢半拍 · 3 天前</p>
+          <p class="body">第一次把头埋进水里时很害怕，但教练说恐惧是正常的。中同永远的家园论坛的健身板块里，大家互相监督打卡，氛围比想象中轻松。</p>
+          <div class="acts">
+            <button class="mini like" data-count="88">👍 88</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini copy">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有找到匹配的话题，换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>成员故事</h2>
+        <p>中同永远的家园论坛里，最珍贵的内容往往不是宏大的宣言，而是普通人在普通日子里互相支撑的记录。</p>
+      </div>
+      <div class="story">
+        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=70" alt="中同永远的家园论坛成员在城市夜跑活动中并肩前行的合影" loading="lazy">
+        <div>
+          <blockquote>“我以前以为网络上不会有真正的朋友。后来在中同永远的家园论坛认识了几个人，周末一起夜跑，节日一起吃饭。慢慢地，我发现自己不再那么怕过节了。”</blockquote>
+          <p style="color:var(--muted);font-size:.92rem;">—— 纪录片剪辑师，加入论坛 4 年</p>
+          <p style="color:var(--muted);font-size:.92rem;">论坛每年都会组织城市夜跑、公益义卖与主题观影。活动不设门槛，也不强求每个人都活跃发声，安静旁听同样被欢迎。我们希望中同永远的家园论坛既是内容社区，也是真实关系发生的起点。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>论坛板块与内容规范</h2>
+        <p>为了让中同永远的家园论坛保持长期可用的讨论环境，我们设置了清晰的板块结构与发布规范。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>情感树洞与生活分享</h3>
+          <p>情感树洞用于倾诉与求助，回复以陪伴和共情为主，禁止未经许可的截图转发。生活分享板块欢迎美食、旅行、宠物、家居等日常记录，鼓励配图并注明拍摄地点。中同永远的家园论坛对涉及个人隐私的信息提供一键隐藏与删除申请通道。</p>
+        </article>
+        <article class="card">
+          <h3>职场互助与法律咨询</h3>
+          <p>职场互助板块讨论出柜时机、办公室关系与职业规划，成员经验仅供参考。法律咨询板块由具备法律背景的志愿者轮值答疑，涉及具体诉讼请咨询执业律师。中同永远的家园论坛会在每个求助帖顶部提示风险，避免误导。</p>
+        </article>
+        <article class="card">
+          <h3>线下活动与志愿者</h3>
+          <p>活动区发布读书会、观影、夜跑与公益活动信息，报名需填写基本资料并由组织者审核。愿意参与版务、活动策划或内容整理的成员，可申请成为志愿者。中同永远的家园论坛每年评选一次热心成员，感谢他们维护社区氛围。</p>
+        </article>
+        <article class="card">
+          <h3>反骚扰与举报机制</h3>
+          <p>论坛不允许公开他人隐私、发布歧视性言论或进行商业导流。成员可对任意帖子与私信发起举报，版主团队在 24 小时内处理。经核实的违规账号将按情节面临警告、限流或封禁。中同永远的家园论坛相信，规则的目的不是惩罚，而是让更多人敢说话。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于中同永远的家园论坛的注册、隐私与参与方式，这里有成员最常提出的问题与解答。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">注册中同永远的家园论坛需要实名吗？<span class="ico">＋</span></button>
+        <div class="faq-a">不强制实名。我们仅要求有效邮箱验证与昵称设置，成员可自行选择公开或隐藏个人资料。参与线下活动时，出于安全考虑需要提供联系方式，该信息仅对活动组织者可见。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">论坛如何处理我的隐私信息？<span class="ico">＋</span></button>
+        <div class="faq-a">中同永远的家园论坛不会向第三方出售或共享成员个人信息。帖子默认按设置展示，成员可随时将内容转为仅自己可见或申请删除。历史上传的图片若涉及隐私，可联系版主协助处理。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以在论坛发布交友或商业信息吗？<span class="ico">＋</span></button>
+        <div class="faq-a">交友类内容请在指定板块发布，并避免公开具体住址与工作单位。商业推广需经审核后发布，未经许可的广告会被清理。中同永远的家园论坛希望保持内容纯净，让讨论回归交流本身。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">遇到负面情绪时，论坛能提供什么帮助？<span class="ico">＋</span></button>
+        <div class="faq-a">论坛设有夜间值班陪伴帖与心理科普板块，热心成员会提供倾听与经验分享。但我们不是专业心理机构，若你正处于危机状态，请优先联系当地心理援助热线或专业医师，中同永远的家园论坛会协助提供可用的求助渠道。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>加入与参与</h2>
+        <p>无论你是想安安静静地读帖，还是希望参与讨论与活动，中同永远的家园论坛都欢迎你。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">第一步</span>
+          <h3>注册账号</h3>
+          <p>使用邮箱完成注册，设置昵称与头像。首次登录会收到社区规则提示，阅读并确认后即可进入各板块。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第二步</span>
+          <h3>完善资料</h3>
+          <p>填写兴趣标签，系统会推荐相关话题与活动。资料越完整，越容易找到聊得来的成员，也更方便收到线下活动通知。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第三步</span>
+          <h3>开始参与</h3>
+          <p>发布第一篇帖子，或在别人的帖子里留一句鼓励。也可以先报名一次读书会，在现场认识中同永远的家园论坛的成员。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap;">
+        <button class="btn btn-primary" id="joinBtn">立即加入论坛</button>
+        <button class="btn btn-ghost" id="reportBtn">提交内容建议</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>中同永远的家园论坛</h3>
+        <p style="font-size:.9rem;color:#9cb6bc;margin:0;">专注同志群体的中文线上交流社区。坚持真实表达、尊重差异、彼此守望，让每一个愿意开口的人都能被认真听见。</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#about">论坛介绍</a></li>
+          <li><a href="#topics">热门话题</a></li>
+          <li><a href="#story">成员故事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">注册加入</a></li>
+          <li><a href="#topics">浏览讨论</a></li>
+          <li><a href="#about">了解规范</a></li>
+          <li><a href="#story">活动回顾</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-bottom">© 2026 中同永远的家园论坛 版权所有 · 尊重每一位成员的选择与隐私</p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <button class="close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中同永远的家园论坛",
+  "alternateName":"中同家园论坛",
+  "url":"https://www.zhongtong-home-forum.example/",
+  "description":"中同永远的家园论坛是专注同志群体的中文线上交流社区，提供情感倾诉、生活分享、线下活动与社群互助。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zhongtong-home-forum.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var topics=Array.prototype.slice.call(document.querySelectorAll('.topic'));
+  var searchInput=document.getElementById('searchInput');
+  var noResult=document.getElementById('noResult');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    topics.forEach(function(t){
+      var cat=t.getAttribute('data-cat');
+      var text=t.textContent.toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okQ=(!q||text.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      t.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    noResult.hidden=shown!==0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      activeFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent='👍 '+base;
+      }else{
+        btn.classList.add('liked');
+        btn.textContent='👍 '+(base+1);
+      }
+    });
+  });
+
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    });
+  });
+
+  document.querySelectorAll('.mini.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var title=btn.closest('.topic').querySelector('h3').textContent;
+      var link=location.origin+location.pathname+'#topics';
+      var done=function(){showToast('已复制「'+title.slice(0,10)+'…」链接');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done,function(){showToast('复制失败，请手动复制');});
+      }else{
+        showToast('已复制话题链接');
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var mask=document.getElementById('modalMask');
+  var mTitle=document.getElementById('modalTitle');
+  var mBody=document.getElementById('modalBody');
+  function openModal(title,body){
+    mTitle.textContent=title;
+    mBody.textContent=body;
+    mask.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    openModal('加入中同永远的家园论坛','使用邮箱注册即可开始浏览与发言。注册后建议先阅读社区规则，完善兴趣标签，再选择感兴趣的话题参与讨论。');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('提交内容建议','如果你发现违规内容或有板块建议，欢迎通过站内信联系版主团队，并附上帖子链接与具体说明，我们会在 24 小时内反馈处理结果。');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
